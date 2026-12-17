@@ -1,0 +1,15 @@
+{
+  "name": "ara1025-soil-monitor",
+  "version": "1.0.0",
+  "description": "Soil Monitor / Monitor de Solo / Monitor de Suelo — local, private soil indicators and alerts by layer (0-10/10-30/30-60 cm). TypeScript, Node 22+ stdlib only, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
