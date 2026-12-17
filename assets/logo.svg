@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1025 Soil Monitor logo">
+  <rect width="256" height="256" rx="52" fill="#17100b"/>
+  <rect x="36" y="52" width="184" height="14" rx="7" fill="#7fae4c"/>
+  <rect x="36" y="72" width="184" height="46" rx="12" fill="#6b4023"/>
+  <rect x="36" y="124" width="184" height="46" rx="12" fill="#4c2c15"/>
+  <rect x="36" y="176" width="184" height="40" rx="12" fill="#33200f"/>
+  <rect x="52" y="100" width="92" height="9" rx="4.5" fill="#e07850"/>
+  <rect x="52" y="152" width="138" height="9" rx="4.5" fill="#e07850"/>
+  <rect x="52" y="198" width="64" height="9" rx="4.5" fill="#ffb38a"/>
+  <circle cx="188" cy="88" r="7" fill="#ffb38a"/>
+  <circle cx="72" cy="140" r="5" fill="#c9a98c"/>
+  <circle cx="170" cy="192" r="5" fill="#c9a98c"/>
+</svg>

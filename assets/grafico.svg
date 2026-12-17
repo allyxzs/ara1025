@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" role="img" aria-label="ARA 1025 Soil Monitor chart">
+<rect width="880" height="520" fill="#17100b"/>
+<text x="70" y="44" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#f5e9dd">ARA 1025 · Soil Monitor</text>
+<text x="70" y="70" font-family="system-ui,sans-serif" font-size="14" fill="#c9a98c">North field — demo plot (fictional) · 2026-12-17 · overall 62.8/100 (fair)</text>
+<rect x="70" y="88" width="380" height="8" rx="4" fill="#7fae4c"/>
+<rect x="70" y="96" width="380" height="112" rx="14" fill="#5a3620" stroke="#ffffff22"/>
+<rect x="86" y="180" width="49" height="12" rx="6" fill="#e07850"/>
+<text x="86" y="126" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#f5e9dd">0-10 cm</text>
+<text x="86" y="150" font-family="system-ui,sans-serif" font-size="13" fill="#e8d3bd">moisture 14% · pH 5.2 · organic matter 2.2% · 27°C</text>
+<text x="506" y="126" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#f5e9dd">Health 0-10 cm — 57.8/100</text>
+<rect x="506" y="138" width="300" height="14" rx="7" fill="#2b1d12"/>
+<rect x="506" y="138" width="173" height="14" rx="7" fill="#e07850"/>
+<text x="506" y="178" font-family="system-ui,sans-serif" font-size="13" fill="#c9a98c">trend declining (-15.6) · alerts 2</text>
+<rect x="70" y="214" width="380" height="112" rx="14" fill="#432714" stroke="#ffffff22"/>
+<rect x="86" y="298" width="84" height="12" rx="6" fill="#e07850"/>
+<text x="86" y="244" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#f5e9dd">10-30 cm</text>
+<text x="86" y="268" font-family="system-ui,sans-serif" font-size="13" fill="#e8d3bd">moisture 24% · pH 6 · organic matter 1.8% · 22°C</text>
+<text x="506" y="244" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#f5e9dd">Health 10-30 cm — 76.2/100</text>
+<rect x="506" y="256" width="300" height="14" rx="7" fill="#2b1d12"/>
+<rect x="506" y="256" width="229" height="14" rx="7" fill="#e07850"/>
+<text x="506" y="296" font-family="system-ui,sans-serif" font-size="13" fill="#c9a98c">trend declining (-4.2) · alerts 1</text>
+<rect x="70" y="332" width="380" height="112" rx="14" fill="#2e1a0e" stroke="#ffffff22"/>
+<rect x="86" y="416" width="167" height="12" rx="6" fill="#e07850"/>
+<text x="86" y="362" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#f5e9dd">30-60 cm</text>
+<text x="86" y="386" font-family="system-ui,sans-serif" font-size="13" fill="#e8d3bd">moisture 48% · pH 6.8 · organic matter 1% · 18°C</text>
+<text x="506" y="362" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#f5e9dd">Health 30-60 cm — 55.2/100</text>
+<rect x="506" y="374" width="300" height="14" rx="7" fill="#2b1d12"/>
+<rect x="506" y="374" width="166" height="14" rx="7" fill="#e07850"/>
+<text x="506" y="414" font-family="system-ui,sans-serif" font-size="13" fill="#c9a98c">trend declining (-22) · alerts 2</text>
+<text x="70" y="498" font-family="system-ui,sans-serif" font-size="12" fill="#9a7c60">Indicators only — does not replace laboratory soil analysis. Generated locally by ara1025 grafico.</text>
+</svg>
