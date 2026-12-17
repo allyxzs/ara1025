@@ -1,0 +1,5 @@
+#!/bin/sh
+# ARA 1025 Soil Monitor — launcher. TypeScript type stripping on Node 22+, zero dependencies.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec node "$DIR/src/main.ts" "$@"
